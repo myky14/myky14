@@ -5,7 +5,7 @@
 </p>
 <h1 align="center">I'm Nguyen Du My Ky</h1>
 <p align="center">
-  <strong>Accounting Assistant &middot; Business Information Systems Student</strong>
+  <strong>Service Quality Analyst &middot; Accounting Assistant &middot; Data Analytics & Business Intelligence</strong>
 </p>
 
 <p align="center">
@@ -26,19 +26,22 @@
 
 ## About Me
 
-- 👨🏽‍💻 Working as an Accounting Assistant
-- 🎓 Studying Business Information Systems
-- 🌱 Currently learning AI Agents, LangGraph, MCP, and RAG
-- 📊 Interested in Data Analytics, Automation, and Business Systems
-- 🛠️ Building projects around accounting workflows and automation
+- 👨🏽‍💻 Working as a remote Accounting Assistant, learning about financial data and accounting.
+- 📊 Working as a SQA at DHL Express, focusing on operational data, KPI reporting, and dashboard development.
+- 🔍 Interested in turning complex business data into meaningful insights and better decisions.
+- 🛠️ Exploring data automation through Python and practical AI applications.
+- 💡 Building projects around data analytics, business intelligence, and process improvement.
+- 🌱 Continuously learning about AI Agents, LangGraph, MCP, and RAG.
 - 🤝 Looking to connect with people working in Data, AI, and Business Technology
 - ☕ Based in Ho Chi Minh City, Vietnam
+
 
 ## Tech Stack
 
 ### Data
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square&logo=microsoftpowerbi&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
