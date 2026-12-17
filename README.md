@@ -1,6 +1,7 @@
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=1000&pause=2000&center=true&vCenter=true&width=300&lines=(Oh,+hi!)"
+    src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&duration=1000&pause=2000&center=true&vCenter=true&width=400&height=60&lines=%28Oh%2C+hi%21%29"
+    alt="Typing SVG"
   />
 </p>
 <h1 align="center">I'm Nguyen Du My Ky</h1>
